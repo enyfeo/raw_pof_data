@@ -1,7 +1,7 @@
 {
   "units": "degrees_north",
   "standard_name": "latitude",
-  "long_name": "Latitude",
+  "long_name": "latitude",
   "_ARRAY_DIMENSIONS": [
     "lat"
   ]

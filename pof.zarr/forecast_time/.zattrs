@@ -1,7 +1,7 @@
 {
   "long_name": "Forecast time index",
   "description": "Original time coordinates",
-  "units": "days since 2026-11-16 00:00:00",
+  "units": "nanoseconds since 1970-01-01",
   "calendar": "proleptic_gregorian",
   "_ARRAY_DIMENSIONS": [
     "base_time",

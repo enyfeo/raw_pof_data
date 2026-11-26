@@ -1,7 +1,7 @@
 {
   "units": "degrees_east",
   "standard_name": "longitude",
-  "long_name": "Longitude",
+  "long_name": "longitude",
   "_ARRAY_DIMENSIONS": [
     "lon"
   ]

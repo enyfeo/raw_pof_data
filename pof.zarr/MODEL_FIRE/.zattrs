@@ -1,4 +1,8 @@
 {
+  "long_name": "Probability of fire detection",
+  "units": "1",
+  "level_type": "surface",
+  "_earthkit": "{\"message\": {\"__bytes_b64__\": \"R1JJQv//AgIAAAAAAAAAswAAABUBAGIAAAQAAQfqCxkAAAAAAgAAAEgDAABi7pAAAAAABv///////////////////wAADhAAAAcJAAAAAP////8FXUqAAAAAADCFXUqAFXOjYAABhqAAAYagAAAAACIEAAAAAAQrAP+AAAAAAQAAAAAB//////////////8AAAAVBQAVDcUAAEOIgACACgAAAAAAAAAGBv8AAAAFBzc3Nzc=\"}, \"bitsPerValue\": 24}",
   "_ARRAY_DIMENSIONS": [
     "base_time",
     "forecast_index",

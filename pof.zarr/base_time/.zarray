@@ -1,9 +1,9 @@
 {
   "shape": [
-    3
+    4
   ],
   "chunks": [
-    3
+    1
   ],
   "dtype": "<i8",
   "fill_value": null,
